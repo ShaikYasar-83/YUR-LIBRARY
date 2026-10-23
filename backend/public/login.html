@@ -5,13 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Login — YUR LIBRARY</title>
   <link rel="icon" type="image/jpeg" href="/favicon.jpeg"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"/>
+  <link rel="stylesheet" href="/css/styles.css"/>
   <script>
      // Automatically redirect to the modern React-based login while preserving query parameters
      window.location.href = "/login" + window.location.search;
   </script>
 </head>
 <body class="bright-theme">
-<div class="auth-container">
+<div class="auth-container" style="flex-direction: column;">
   <div class="auth-card">
 
     <div class="auth-header">
@@ -21,8 +23,6 @@
       </div>
       <p style="color:var(--text-muted); font-size:0.9rem;">Sign in to access your college notes</p>
     </div>
-
-    <!-- Alert container removed because we are using toast-container now -->
 
     <form id="login-form" novalidate>
       <div class="mb-3" style="margin-bottom: 1.25rem;">
@@ -50,6 +50,23 @@
       <a href="register.html" style="color:var(--accent-1);font-weight:600;margin-left:0.25rem;">Create account</a>
     </p>
   </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-socials">
+        <a href="https://www.linkedin.com/company/yur-library/posts/" target="_blank" rel="noopener noreferrer" aria-label="Follow YUR LIBRARY on LinkedIn" class="social-linkedin">
+          <i class="bi bi-linkedin"></i>
+        </a>
+        <a href="https://www.instagram.com/yur_library/" target="_blank" rel="noopener noreferrer" aria-label="Follow YUR LIBRARY on Instagram" class="social-instagram">
+          <i class="bi bi-instagram"></i>
+        </a>
+        <a href="mailto:yurlibrary@gmail.com" aria-label="Send email to YUR LIBRARY" class="social-email">
+          <i class="bi bi-envelope-fill"></i>
+        </a>
+      </div>
+      <p class="footer-copy">&copy; 2026 YUR LIBRARY. All rights reserved.</p>
+    </div>
+  </footer>
 </div>
 
 <script src="/js/api.js"></script>

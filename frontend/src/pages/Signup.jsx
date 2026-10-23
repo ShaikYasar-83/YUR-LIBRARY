@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { BASE_URL } from '../api';
+import Footer from '../components/Footer';
 
 const Signup = () => {
   const [formData, setFormData] = useState({
@@ -168,6 +169,7 @@ const Signup = () => {
           <Link to="/login" style={{ color: 'var(--accent-1)', fontWeight: 600, marginLeft: '0.4rem' }}>Sign In</Link>
         </p>
       </div>
+      <Footer />
     </div>
   );
 };

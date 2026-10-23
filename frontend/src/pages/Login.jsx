@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { BASE_URL } from '../api';
+import Footer from '../components/Footer';
 
 const Login = () => {
   const [email, setEmail] = useState('');
@@ -192,6 +193,7 @@ const Login = () => {
           </p>
         )}
       </div>
+      <Footer />
     </div>
   );
 };
