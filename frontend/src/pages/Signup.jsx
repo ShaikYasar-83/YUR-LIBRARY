@@ -51,7 +51,7 @@ const Signup = () => {
   };
 
   return (
-    <div className="auth-container">
+    <div className="auth-container" style={{ flexDirection: 'column' }}>
       <div className="auth-card" style={{ maxWidth: '480px' }}>
         <div className="auth-header">
           <div className="nav-logo" style={{ justifyContent: 'center', marginBottom: '0.5rem', fontSize: '1.5rem' }}>
